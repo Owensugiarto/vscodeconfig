@@ -1,0 +1,11 @@
+{
+    "mssql.connectionGroups": [
+        {
+            "name": "ROOT",
+            "id": "ROOT"
+        }
+    ],
+    "liveServer.settings.donotShowInfoMsg": true,
+    "claudeCode.preferredLocation": "panel",
+    "mssql.showChangelogOnUpdate": false
+}
